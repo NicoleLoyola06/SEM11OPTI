@@ -12,7 +12,7 @@ import urllib.request
 # -------------------------------------------------------
 # Descargar el modelo si no existe
 # -------------------------------------------------------
-MODEL_PATH = "hand_landmarker.task"
+MODEL_PATH = "Modelo de Manos.task"
 if not os.path.exists(MODEL_PATH):
     print("Descargando modelo de manos...")
     url = "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task"
