@@ -10,10 +10,16 @@ Docente: Mg. Huerta Rojas, Miguel Angel
 Universidad: Universidad Privada San Juan Bautista — Filial Chincha
 
 Descripción
-Aplicación de detección y clasificación de manos en tiempo real usando la cámara web. El sistema detecta los 21 puntos (landmarks) de la mano y clasifica el gesto mostrado.
+Aplicación de detección y clasificación de manos en tiempo real usando la cámara web. 
+El sistema detecta los 21 puntos (landmarks) de la mano y clasifica el gesto mostrado.
 
 Tecnologías usadas
-LibreríaVersiónRolPython3.13.3Lenguaje baseOpenCV (cv2)4.13.0Captura de video, dibujo en pantallaMediaPipe0.10.35Detección de landmarks de la manoNumPy2.2.6Manejo de arrays de imagen
+LibreríaVersiónRolPython3.13.3
+Lenguaje baseOpenCV (cv2)4.13.0
+Captura de video, dibujo en pantalla
+MediaPipe0.10.35
+Detección de landmarks de la manoNumPy2.2.6
+Manejo de arrays de imagen
 
 Gestos que detecta
 GestoDescripciónMano CerradaNingún dedo extendidoMano AbiertaLos 5 dedos extendidosPulgar ArribaSolo el pulgar extendidoSeñal VÍndice y medio extendidosSeñalandoSolo el índice extendidoRockÍndice y meñique extendidos
